@@ -1,0 +1,3 @@
+- You can [increase game speed](https://github.com/Albeoris/Memoria.Persona5T/wiki/Features-Speed.cfg) (Default Key: F1).
+- You can [export game data](https://github.com/Albeoris/Memoria.Persona5T/wiki/Features-Assets.cfg) (Export disabled by default)
+  - The [mod system](https://github.com/Albeoris/Memoria.Persona5T/wiki/Features-Assets.cfg) allows you to add, remove and modify data from CSV files without changing the entire file. Thus, different mods can change different parts of the same file and not conflict with each other. 
